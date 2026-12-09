@@ -196,7 +196,7 @@ def find_skyline(buildings, lo, hi):
 
 
 # ---------------------------------------------------------------------------
-# Drawing the skyline (extra, not part of the algorithm)
+# Drawing the skyline (ONLY FOR VISUALIZATION, nNOT PART OF THE ALGORITHM or O(N LOG N) WORK)
 # ---------------------------------------------------------------------------
 # After the skyline is found, main() also saves two pictures of it in the
 # Outputs folder:
@@ -205,7 +205,7 @@ def find_skyline(buildings, lo, hi):
 #                         a light blue box, the skyline as a thick red outline on top
 # The drawing runs after find_skyline() and is not part of the O(n log n) work.
 # Only the Python standard library is used.
-
+#-----------------------------------------------------------------------------------
 
 def height_at_columns(skyline, x0, x1, cols):
     """For each of `cols` equal columns between x0 and x1, the tallest skyline
@@ -432,7 +432,7 @@ def main():
         )
         sys.exit(1)
 
-    # ~ and relative paths are turned into full paths, so the messages below
+    # And relative paths are turned into full paths, so the messages below
     # always show exactly which files were used
     input_path = os.path.abspath(os.path.expanduser(sys.argv[1]))
     given = os.path.abspath(os.path.expanduser(sys.argv[2])) if len(sys.argv) == 3 else None
