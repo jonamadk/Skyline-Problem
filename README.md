@@ -43,6 +43,15 @@ done
 
 On Windows, use `python` instead of `python3` and `InputsOutputs\Input1.txt`.
 
+
+
+| Input | What it tests |
+|-------|---------------|
+| Input1 | The example from the assignment sheet (output matches the sheet exactly) |
+| Input2 | Ties and overlaps: touching buildings with the same height become one strip, a duplicate building, buildings sharing an x, a building hidden behind taller ones, a wide low building under everything |
+| Input3 | Gaps and ground level: a building at x = 0, a height-0 building, gaps where the skyline drops to 0, touching buildings of different heights |
+| Input4 | Unsorted input with messy formatting (blank lines, extra spaces, brackets); nested buildings forming a staircase up and down, then a separate group |
+
 Each run writes three files to `Outputs/`, named after the input file:
 
 | File | What's in it |
@@ -51,22 +60,7 @@ Each run writes three files to `Outputs/`, named after the input file:
 | `Outputs/Input1_visual_output.svg` | A picture: every building as a light blue box and the skyline as a red outline (open in any web browser) |
 | `Outputs/Input1_textual_output.txt` | The skyline drawn with `#` characters (also printed on screen) |
 
-**Absolute paths.** The assignment gives the program the paths to the input and output
-files. That works too:
 
-```bash
-python3 skyline.py /full/path/to/HW2_Skyline-Algo/InputsOutputs/Input1.txt /full/path/to/HW2_Skyline-Algo/Outputs/Input1_numerical_output.txt
-```
-
-The numerical output is written to exactly the path given. The visual and textual outputs
-go in the same folder. Put a path in quotes if it contains spaces.
-
-| Input | What it tests |
-|-------|---------------|
-| Input1 | The example from the assignment sheet (output matches the sheet exactly) |
-| Input2 | Ties and overlaps: touching buildings with the same height become one strip, a duplicate building, buildings sharing an x, a building hidden behind taller ones, a wide low building under everything |
-| Input3 | Gaps and ground level: a building at x = 0, a height-0 building, gaps where the skyline drops to 0, touching buildings of different heights |
-| Input4 | Unsorted input with messy formatting (blank lines, extra spaces, brackets); nested buildings forming a staircase up and down, then a separate group |
 
 ## Create and run your own input
 

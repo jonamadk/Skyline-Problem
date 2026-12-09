@@ -1,10 +1,18 @@
 # CS8045 - Advanced Analysis of Algorithms, Fall 2026 - Assignment 2
-# The Skyline Problem, solved with divide and conquer in O(n log n)
-#
-# Team:
+# The Skyline Problem, solved with divide and conquer in O(n log n).
+
+#----------------------------------------------------------------------------
+#                           Team and Authorship
+#----------------------------------------------------------------------------
 #   Name: Kushal Subedi, Email: ksubedi1@students.kennesaw.edu
 #   Name: Manoj Adhikari, Email: madhikar@students.kennesaw.edu
-#
+# ---------------------------------------------------------------------------
+
+
+
+# ---------------------------------------------------------------------------
+#                      Instructions to run the program
+# ---------------------------------------------------------------------------
 # Run:  python3 skyline.py <input_file> [output_file]
 #   e.g. python3 skyline.py InputsOutputs/Input1.txt
 #   or   python3 skyline.py /Users/me/HW2_Skyline-Algo/InputsOutputs/Input1.txt /Users/me/HW2_Skyline-Algo/Outputs/Output1.txt
@@ -14,15 +22,19 @@
 #   Outputs/Output1.txt          - the skyline as "h, x" lines
 #   Outputs/visual_output1.svg   - a picture of it (open in a web browser)
 #   Outputs/textual_output1.txt  - the skyline drawn with '#' characters
-# If an output file is given, the numerical output goes exactly there and the
-# other two go in the same folder.
-#
+#----------------------------------------------------------------------------
+
+#----------------------------------------------------------------------------
 # Input file:       one building per line, "H, Lx, Rx" (height, left x, right x)
 # Numerical output: one strip per line,    "h, x"      (height of the strip, x where it starts)
 #                   the last line is always "0, x" = where the skyline drops back to the ground
-#
+
+#----------------------------------------------------------------------------
+
+
+
 # ---------------------------------------------------------------------------
-# Pseudo-code
+#                             Pseudo-code
 # ---------------------------------------------------------------------------
 #
 #   SKYLINE(B[lo..hi])                      # B = list of buildings (H, Lx, Rx)
@@ -184,7 +196,7 @@ def find_skyline(buildings, lo, hi):
 
 
 # ---------------------------------------------------------------------------
-# Drawing the skyline (extra, not part of the algorithm)
+# Drawing the skyline (ONLY FOR VISUALIZATION, nNOT PART OF THE ALGORITHM or O(N LOG N) WORK)
 # ---------------------------------------------------------------------------
 # After the skyline is found, main() also saves two pictures of it in the
 # Outputs folder:
@@ -193,7 +205,7 @@ def find_skyline(buildings, lo, hi):
 #                         a light blue box, the skyline as a thick red outline on top
 # The drawing runs after find_skyline() and is not part of the O(n log n) work.
 # Only the Python standard library is used.
-
+#-----------------------------------------------------------------------------------
 
 def height_at_columns(skyline, x0, x1, cols):
     """For each of `cols` equal columns between x0 and x1, the tallest skyline
@@ -420,7 +432,7 @@ def main():
         )
         sys.exit(1)
 
-    # ~ and relative paths are turned into full paths, so the messages below
+    # And relative paths are turned into full paths, so the messages below
     # always show exactly which files were used
     input_path = os.path.abspath(os.path.expanduser(sys.argv[1]))
     given = os.path.abspath(os.path.expanduser(sys.argv[2])) if len(sys.argv) == 3 else None
