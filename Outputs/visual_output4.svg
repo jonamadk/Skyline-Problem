@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="460" viewBox="0 0 900 460" font-family="sans-serif">
+<rect width="100%" height="100%" fill="white"/>
+<text x="55" y="28" font-size="16" font-weight="bold">Skyline of Input4.txt</text>
+<rect x="77.57" y="372.00" width="225.71" height="33.00" fill="#4a7fb5" fill-opacity="0.18" stroke="#4a7fb5" stroke-width="1"/>
+<rect x="145.29" y="273.00" width="90.29" height="132.00" fill="#4a7fb5" fill-opacity="0.18" stroke="#4a7fb5" stroke-width="1"/>
+<rect x="100.14" y="339.00" width="180.57" height="66.00" fill="#4a7fb5" fill-opacity="0.18" stroke="#4a7fb5" stroke-width="1"/>
+<rect x="122.71" y="306.00" width="135.43" height="99.00" fill="#4a7fb5" fill-opacity="0.18" stroke="#4a7fb5" stroke-width="1"/>
+<rect x="167.86" y="240.00" width="45.14" height="165.00" fill="#4a7fb5" fill-opacity="0.18" stroke="#4a7fb5" stroke-width="1"/>
+<rect x="732.14" y="75.00" width="22.57" height="330.00" fill="#4a7fb5" fill-opacity="0.18" stroke="#4a7fb5" stroke-width="1"/>
+<rect x="619.29" y="141.00" width="225.71" height="264.00" fill="#4a7fb5" fill-opacity="0.18" stroke="#4a7fb5" stroke-width="1"/>
+<line x1="55" y1="405.0" x2="855" y2="405.0" stroke="#333"/>
+<line x1="55" y1="405.0" x2="55" y2="55" stroke="#333"/>
+<polyline points="77.57,405.00 77.57,405.00 77.57,372.00 100.14,372.00 100.14,339.00 122.71,339.00 122.71,306.00 145.29,306.00 145.29,273.00 167.86,273.00 167.86,240.00 213.00,240.00 213.00,273.00 235.57,273.00 235.57,306.00 258.14,306.00 258.14,339.00 280.71,339.00 280.71,372.00 303.29,372.00 303.29,405.00 619.29,405.00 619.29,141.00 732.14,141.00 732.14,75.00 754.71,75.00 754.71,141.00 845.00,141.00 845.00,405.00" fill="none" stroke="#d62728" stroke-width="3" stroke-linejoin="miter"/>
+<text x="77.57" y="423.0" font-size="12" text-anchor="middle">1</text>
+<text x="100.14" y="423.0" font-size="12" text-anchor="middle">2</text>
+<text x="122.71" y="423.0" font-size="12" text-anchor="middle">3</text>
+<text x="145.29" y="423.0" font-size="12" text-anchor="middle">4</text>
+<text x="167.86" y="423.0" font-size="12" text-anchor="middle">5</text>
+<text x="213.00" y="423.0" font-size="12" text-anchor="middle">7</text>
+<text x="235.57" y="423.0" font-size="12" text-anchor="middle">8</text>
+<text x="258.14" y="423.0" font-size="12" text-anchor="middle">9</text>
+<text x="280.71" y="423.0" font-size="12" text-anchor="middle">10</text>
+<text x="303.29" y="423.0" font-size="12" text-anchor="middle">11</text>
+<text x="619.29" y="423.0" font-size="12" text-anchor="middle">25</text>
+<text x="732.14" y="423.0" font-size="12" text-anchor="middle">30</text>
+<text x="754.71" y="423.0" font-size="12" text-anchor="middle">31</text>
+<text x="845.00" y="423.0" font-size="12" text-anchor="middle">35</text>
+<text x="47" y="376.00" font-size="12" text-anchor="end">1</text>
+<line x1="51" y1="372.00" x2="55" y2="372.00" stroke="#333"/>
+<text x="47" y="343.00" font-size="12" text-anchor="end">2</text>
+<line x1="51" y1="339.00" x2="55" y2="339.00" stroke="#333"/>
+<text x="47" y="310.00" font-size="12" text-anchor="end">3</text>
+<line x1="51" y1="306.00" x2="55" y2="306.00" stroke="#333"/>
+<text x="47" y="277.00" font-size="12" text-anchor="end">4</text>
+<line x1="51" y1="273.00" x2="55" y2="273.00" stroke="#333"/>
+<text x="47" y="244.00" font-size="12" text-anchor="end">5</text>
+<line x1="51" y1="240.00" x2="55" y2="240.00" stroke="#333"/>
+<text x="47" y="145.00" font-size="12" text-anchor="end">8</text>
+<line x1="51" y1="141.00" x2="55" y2="141.00" stroke="#333"/>
+<text x="47" y="79.00" font-size="12" text-anchor="end">10</text>
+<line x1="51" y1="75.00" x2="55" y2="75.00" stroke="#333"/>
+<rect x="650" y="14" width="14" height="14" fill="#4a7fb5" fill-opacity="0.18" stroke="#4a7fb5"/>
+<text x="670" y="26" font-size="12">building</text>
+<line x1="740" y1="21" x2="765" y2="21" stroke="#d62728" stroke-width="3"/>
+<text x="772" y="26" font-size="12">skyline</text>
+</svg>

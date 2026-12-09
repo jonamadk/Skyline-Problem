@@ -1,0 +1,43 @@
+TEST INPUTS - INFO
+==================
+
+What each test input checks and where its outputs go. Run from the project
+folder (the one with skyline.py):
+
+Run:  python3 skyline.py InputsOutputs/InputN.txt
+
+Each run writes three files to Outputs/, named after the input:
+  Outputs/InputN_numerical_output.txt   the skyline as 'h, x' lines (assignment format)
+  Outputs/InputN_visual_output.svg      picture of buildings + skyline (open in a browser)
+  Outputs/InputN_textual_output.txt     the skyline drawn with '#'
+
+Input        Numerical output                       Case
+-----        ----------------                       ----
+Input1.txt   Outputs/Input1_numerical_output.txt    The example from the assignment sheet
+Input2.txt   Outputs/Input2_numerical_output.txt    Ties and overlaps: same-height touching buildings, duplicate, hidden building
+Input3.txt   Outputs/Input3_numerical_output.txt    Gaps and ground level: x = 0, height-0 building, skyline drops to 0
+Input4.txt   Outputs/Input4_numerical_output.txt    Unsorted input, messy formatting, staircase up and down
+
+
+Details
+-------
+Input1  The sheet's example. Its numerical output matches the sheet exactly.
+Input2  5,2,4 and 5,4,7 touch at x=4 with the same height, so they become one strip
+        (no extra point at x=4). 5,2,4 appears twice. 3,3,6 is hidden behind the 5s.
+        9,8,10 and 6,8,12 start at the same x. 4,1,13 is a wide low building under
+        everything, so the skyline never drops to 0 until x=13.
+Input3  3,0,2 starts at x=0. 0,2,5 has height 0 and does not show up. 4,5,6 and
+        1,6,7 touch with different heights. Gaps at 7-9 and 10-12 make the skyline
+        go back to 0. 7,12,20 and 7,20,21 touch with the same height and merge.
+Input4  Buildings are not in x order, with blank lines, extra spaces and brackets
+        like (1, 1, 11). Five nested buildings form a staircase up to 5 and back
+        down, then a separate group: a tall thin 10,30,31 on top of 8,25,35.
+
+
+Your own input
+--------------
+Write one building per line, 'H, Lx, Rx', save it (e.g. InputsOutputs/Input5.txt)
+and run:  python3 skyline.py InputsOutputs/Input5.txt
+The three outputs go to Outputs/Input5_numerical_output.txt, Input5_visual_output.svg
+and Input5_textual_output.txt. If a line is invalid, the error (with its line number)
+is printed and also written to the numerical output file.
