@@ -4,9 +4,9 @@ Team:
   Name: Kushal Subedi, Email: ksubedi1@students.kennesaw.edu
   Name: Manoj Adhikari, Email: madhikar@students.kennesaw.edu
 
-Every output below was produced by running skyline.py from the project folder.
-Each run saves three files in Outputs/: InputN_numerical_output.txt,
-InputN_visual_output.svg (picture, open in a browser) and InputN_textual_output.txt.
+Every output below was produced by running main.py from the project folder.
+Each run saves three files in Outputs/: OutputN.txt,
+visual_outputN.svg (picture, open in a browser) and textual_outputN.txt.
 
 ======================================================================
 TEST 1: InputsOutputs/Input1.txt
@@ -18,7 +18,7 @@ Tests: The example from the assignment sheet
 4, 4, 9
 2, 7, 12
 7, 11, 14
---- numerical output (Outputs/Input1_numerical_output.txt) ---
+--- numerical output (Outputs/Output1.txt) ---
 6, 1
 8, 3
 6, 5
@@ -26,7 +26,7 @@ Tests: The example from the assignment sheet
 2, 9
 7, 11
 0, 14
---- textual output (Outputs/Input1_textual_output.txt) ---
+--- textual output (Outputs/textual_output1.txt) ---
 8 |          ######
 7 |          ######                  #########
 6 |    ###############               #########
@@ -39,7 +39,7 @@ Tests: The example from the assignment sheet
        1     3     5  6        9     11       14
 
 Scale: 1 row = height 1, 3 character(s) = 1 x unit
---- visual output: Outputs/Input1_visual_output.svg (open in a web browser) ---
+--- visual output: Outputs/visual_output1.svg (open in a web browser) ---
 
 ======================================================================
 TEST 2: InputsOutputs/Input2.txt
@@ -54,14 +54,14 @@ Tests: Ties and overlaps: same-height touching buildings, duplicate, hidden buil
 6, 8, 12
 6, 10, 13
 4, 1, 13
---- numerical output (Outputs/Input2_numerical_output.txt) ---
+--- numerical output (Outputs/Output2.txt) ---
 4, 1
 5, 2
 4, 7
 9, 8
 6, 10
 0, 13
---- textual output (Outputs/Input2_textual_output.txt) ---
+--- textual output (Outputs/textual_output2.txt) ---
 9 |                         ######
   |                         ######
   |                         ######
@@ -75,7 +75,7 @@ Tests: Ties and overlaps: same-height touching buildings, duplicate, hidden buil
        1  2              7  8     10       13
 
 Scale: 1 row = height 1, 3 character(s) = 1 x unit
---- visual output: Outputs/Input2_visual_output.svg (open in a web browser) ---
+--- visual output: Outputs/visual_output2.svg (open in a web browser) ---
 
 ======================================================================
 TEST 3: InputsOutputs/Input3.txt
@@ -89,7 +89,7 @@ Tests: Gaps and ground level: x = 0, height-0 building, skyline drops to 0
 2, 9, 10
 7, 12, 20
 7, 20, 21
---- numerical output (Outputs/Input3_numerical_output.txt) ---
+--- numerical output (Outputs/Output3.txt) ---
 3, 0
 0, 2
 4, 5
@@ -99,7 +99,7 @@ Tests: Gaps and ground level: x = 0, height-0 building, skyline drops to 0
 0, 10
 7, 12
 0, 21
---- textual output (Outputs/Input3_textual_output.txt) ---
+--- textual output (Outputs/textual_output3.txt) ---
 7 |                                     ###########################
   |                                     ###########################
   |                                     ###########################
@@ -111,7 +111,7 @@ Tests: Gaps and ground level: x = 0, height-0 building, skyline drops to 0
     0     2        5  6  7     9  10    12                         21
 
 Scale: 1 row = height 1, 3 character(s) = 1 x unit
---- visual output: Outputs/Input3_visual_output.svg (open in a web browser) ---
+--- visual output: Outputs/visual_output3.svg (open in a web browser) ---
 
 ======================================================================
 TEST 4: InputsOutputs/Input4.txt
@@ -127,7 +127,7 @@ Tests: Unsorted input, messy formatting, staircase up and down
 [5, 5, 7]
 10, 30, 31
   8,25 ,35
---- numerical output (Outputs/Input4_numerical_output.txt) ---
+--- numerical output (Outputs/Output4.txt) ---
 1, 1
 2, 2
 3, 3
@@ -142,7 +142,7 @@ Tests: Unsorted input, messy formatting, staircase up and down
 10, 30
 8, 31
 0, 35
---- textual output (Outputs/Input4_textual_output.txt) ---
+--- textual output (Outputs/textual_output4.txt) ---
 10 |                                                             ##
    |                                                             ##
  8 |                                                   ####################
@@ -158,4 +158,4 @@ Tests: Unsorted input, messy formatting, staircase up and down
                            11                                      31
 
 Scale: 1 row = height 1, 2 character(s) = 1 x unit
---- visual output: Outputs/Input4_visual_output.svg (open in a web browser) ---
+--- visual output: Outputs/visual_output4.svg (open in a web browser) ---
