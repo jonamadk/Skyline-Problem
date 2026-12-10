@@ -2,21 +2,21 @@ TEST INPUTS - INFO
 ==================
 
 What each test input checks and where its outputs go. Run from the project
-folder (the one with skyline.py):
+folder (the one with main.py and visualize.py):
 
-Run:  python3 skyline.py InputsOutputs/InputN.txt
+Run:  python3 main.py InputsOutputs/InputN.txt
 
-Each run writes three files to Outputs/, named after the input:
-  Outputs/InputN_numerical_output.txt   the skyline as 'h, x' lines (assignment format)
-  Outputs/InputN_visual_output.svg      picture of buildings + skyline (open in a browser)
-  Outputs/InputN_textual_output.txt     the skyline drawn with '#'
+Each run writes three files to Outputs/, numbered like the input:
+  Outputs/OutputN.txt           the skyline as 'h, x' lines (assignment format)
+  Outputs/visual_outputN.svg    picture of buildings + skyline (open in a browser)
+  Outputs/textual_outputN.txt   the skyline drawn with '#'
 
-Input        Numerical output                       Case
------        ----------------                       ----
-Input1.txt   Outputs/Input1_numerical_output.txt    The example from the assignment sheet
-Input2.txt   Outputs/Input2_numerical_output.txt    Ties and overlaps: same-height touching buildings, duplicate, hidden building
-Input3.txt   Outputs/Input3_numerical_output.txt    Gaps and ground level: x = 0, height-0 building, skyline drops to 0
-Input4.txt   Outputs/Input4_numerical_output.txt    Unsorted input, messy formatting, staircase up and down
+Input        Output                Case
+-----        ------                ----
+Input1.txt   Outputs/Output1.txt   The example from the assignment sheet
+Input2.txt   Outputs/Output2.txt   Ties and overlaps: same-height touching buildings, duplicate, hidden building
+Input3.txt   Outputs/Output3.txt   Gaps and ground level: x = 0, height-0 building, skyline drops to 0
+Input4.txt   Outputs/Output4.txt   Unsorted input, messy formatting, staircase up and down
 
 
 Details
@@ -37,7 +37,7 @@ Input4  Buildings are not in x order, with blank lines, extra spaces and bracket
 Your own input
 --------------
 Write one building per line, 'H, Lx, Rx', save it (e.g. InputsOutputs/Input5.txt)
-and run:  python3 skyline.py InputsOutputs/Input5.txt
-The three outputs go to Outputs/Input5_numerical_output.txt, Input5_visual_output.svg
-and Input5_textual_output.txt. If a line is invalid, the error (with its line number)
+and run:  python3 main.py InputsOutputs/Input5.txt
+The three outputs go to Outputs/Output5.txt, Outputs/visual_output5.svg
+and Outputs/textual_output5.txt. If a line is invalid, the error (with its line number)
 is printed and also written to the numerical output file.
